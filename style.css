@@ -1,0 +1,72 @@
+body {
+    font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+    /* Barnevennlig font */
+    background-color: #87CEEB;
+    /* HimmelblAť bakgrunn */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 16px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0 0 12px 0;
+    font-size: clamp(1.6rem, 1.5rem + 1vw, 2.6rem);
+}
+
+#game-container {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #228B22;
+    /* SkoggrA,nn canvas-bakgrunn hvis canvas ikke laster */
+}
+
+canvas {
+    background-color: #32CD32;
+    /* GressgrA,nn */
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    max-height: 70vh;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+#instructions {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid #228B22;
+}
+
+#level-name {
+    margin: 0 0 5px 0;
+    color: #228B22;
+    font-size: 1.3em;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    #instructions {
+        padding: 12px 10px;
+    }
+
+    #instructions p {
+        margin: 6px 0;
+        font-size: 0.95rem;
+    }
+}
